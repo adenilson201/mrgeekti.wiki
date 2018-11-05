@@ -12,3 +12,6 @@ Welcome to the mrgeekti wiki!
 * Este também foi meu primeiro commit de projeto no GitHub, aproveitei o projeto para aprender GIT e GITHUB.
 
 * Em breve postarei meus projetos em NodeJs e React.
+
+[Veja o projeto Online, entre com Login e senha "visitante".](https://www.mrgeekti.tech/login.php)
+[Portfólio](https://www.mrgeekti.tech)
